@@ -82,6 +82,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | Week | Date | Portfolio Value | Price % | Cum. Div. | Total Return % | SPY % | vs. SPY |
 |------|------|----------------|---------|-----------|----------------|-------|---------|
 | W1 | November 20, 2026 | $484.35 | -3.13% | $0.19 | -3.09% | -5.52% | +2.43pp |
+| W2 | November 27, 2026 | $506.66 | +1.33% | $0.19 | +1.37% | -0.25% | +1.62pp |
 
 ---
 
@@ -90,6 +91,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | Week | Date | PGR | TJX | ISRG | NFLX | MSFT |
 |------|------|-----|-----|------|------|------|
 | W1 | November 20, 2026 | +2.12% | -2.50% | -6.28% | -4.96% | -4.04% |
+| W2 | November 27, 2026 | +5.54% | +0.40% | +1.03% | +2.08% | -2.39% |
 
 ---
 
@@ -100,6 +102,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | Week | Date | PGR vs KIE | TJX vs XRT | ISRG vs IHI | NFLX vs XLC | MSFT vs IGV | Beaten |
 |------|------|------------|------------|-------------|-------------|-------------|--------|
 | W1 | November 20, 2026 | +3.16pp | +1.72pp | -3.63pp | +0.30pp | +1.41pp | 4 of 5 |
+| W2 | November 27, 2026 | +3.15pp | -0.03pp | -0.76pp | +0.28pp | -3.00pp | 2 of 5 |
 
 ---
 
@@ -117,6 +120,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 - MSFT: **Nov 19, 2026 ex-div earned** ($0.98, record Nov 19, pay Dec 10, per stockanalysis.com and Microsoft's September 15 release), added in W1: +$0.1941, cumulative $0.00 to $0.1941. Next quarterly ex-div ~Feb 2027.
 - TJX: last ex-div was November 12, 2026 ($0.48), before entry, so not earned. Next ~Feb 2027.
 - PGR: last quarterly ex-div October 1, 2026 ($0.10); next quarterly ~early January 2027. Watch for the annual variable dividend declaration in December.
+- W2: no ex-dividend date fell between November 21 and November 27.
 
 ---
 
@@ -191,6 +195,75 @@ The book is two sessions old, and its first move was the AI tilt it was built wi
 ---
 
 *Next check-in: ~November 27, 2026 (Week 2). Thanksgiving November 26, Fed meeting December 8 and 9, PGR November results mid-December.*
+
+### Week 2: November 27, 2026
+
+*Portfolio is 9 days old. All prices are Finnhub quotes stamped November 27, 2026, on all eleven symbols, and match the stockanalysis.com closes to the cent. Markets were closed November 26 for Thanksgiving, and November 27 was a shortened session that closed at 1 p.m. ET.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % | Sector ETF % | vs. Sector |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|--------------|------------|
+| PGR | $226.58 | $239.14 | $105.54 | +$5.54 | +$0.00 | +$5.54 | +5.54% | KIE +2.39% | +3.15pp |
+| TJX | $143.20 | $143.77 | $100.40 | +$0.40 | +$0.00 | +$0.40 | +0.40% | XRT +0.43% | -0.03pp |
+| ISRG | $425.80 | $430.18 | $101.03 | +$1.03 | +$0.00 | +$1.03 | +1.03% | IHI +1.79% | -0.76pp |
+| NFLX | $59.69 | $60.93 | $102.08 | +$2.08 | +$0.00 | +$2.08 | +2.08% | XLC +1.80% | +0.28pp |
+| MSFT | $504.90 | $492.85 | $97.61 | -$2.39 | +$0.19 | -$2.20 | -2.20% | IGV +0.61% | -3.00pp |
+| **Total** | | | **$506.66** | **+$6.66** | **+$0.19** | **+$6.86** | **+1.37%** | | **2 of 5** |
+
+*Price-only return +1.33%; total return **+1.37%**, up 4.46 points from W1's -3.09%. "vs. Sector" compares price returns, matching the dashboard. No new ex-dividend this week. Cumulative dividends $0.1941.*
+
+**Benchmarks:**
+- SPY: $730.13 to $728.32 = **-0.25%** (+5.58% on the week)
+- Portfolio (total return) vs. SPY: **+1.62 pp ahead**
+- Sector scorecard: **2 of 5** positions ahead of their sector ETF (PGR, NFLX), down from 4 of 5. TJX is 0.03 points behind XRT.
+
+*The known AI tilt explains the week. SMH rose 10.00% and the book gained 4.61% of its value against SPY's 5.58%, so the SPY lead narrowed 0.81 points. The sector count fell because TJX and MSFT lagged their ETFs in the rebound, not on company news.*
+
+#### The Week's One Fact
+
+**On November 23, when SMH rose 15.03% and SPY 4.71%, the book gained only $7.20 (1.49%); on November 24, when SMH fell 7.26%, it gained $11.86 (2.41%) while SPY slipped 0.49%.** Those two days are the tilt working in both directions. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**PGR (+3.35% WoW, +5.54% since entry).** Largest move: +2.31% on November 24, when KIE rose 1.24%, Allstate 1.93% and Travelers 1.56% as money rotated into steadier sectors. It rose with insurers on the week (KIE +3.46%) and finished 0.11 points behind its ETF for the week, still 3.15 ahead since entry. No company news; November results come in mid-December.
+
+**TJX (+2.97% WoW, +0.40% since entry).** Largest move: +3.31% on November 24, the day Burlington reported Q3: adjusted EPS $1.73 above estimates, revenue and comps (+1%) short, full-year outlook cut, stock up about 8% (Seeking Alpha). Ross rose 4.21% and Burlington 3.90% that day, so this was the group. TJX fell 1.59% on November 27 while XRT rose 1.15%; no cause found (no company news, Ross +0.43%, the wraps name none).
+
+**ISRG (+7.80% WoW, +1.03% since entry).** Largest move: +4.38% on November 24, when health care led the market (XLV +2.95%, IHI +1.72%, Stryker +2.51%) on a rotation out of chips (Kalkine). Medtronic fell 4.56% on its own report that day, so no medtech read-through. It also rose 4.31% on November 23 with IHI up 2.04%. The gap to IHI narrowed from 3.63 to 0.76 points. No company news; the $450M hospital antitrust settlement was charged in Q3.
+
+**NFLX (+7.40% WoW, +2.08% since entry).** Largest move: +2.56% on November 27, with XLC up 1.99%; Disney and Spotify also rose all four sessions (Disney +7.85%, Spotify +7.51% on the week). It rebounded from a multi-year low with communication stocks and matched XLC's 7.45% on the week. No company news confirmed; one report ties the bounce to an NFL broadcast, which could not be verified.
+
+**MSFT (+1.72% WoW, -2.39% price since entry).** Largest move: +1.65% on November 23, when IGV rose 3.93%. It fell 1.25% on November 25, recovering from about -3% intraday on backlash to its response to the November 12 and 13 cloud outage, the hot core PCE and tariffs (Investing.com, Benzinga). It trailed IGV by 4.68 points on the week but moved with Alphabet (+3.65%) and Amazon (+2.96%): megacaps lagged smaller software in the rebound.
+
+#### Macro Context
+
+Shared with Phase 2's Week 29 entry. Nvidia reinstated Huang on November 23 (Nvidia 8-K); Nvidia rose 31.48% and the S&P 500 4.7%, its best day since April 2025 (Fox Business). On November 24 Nvidia fell 5.86% and health care led; on November 25 October core PCE came in at 3.3% year over year against 3.2% expected, and the 10-year yield fell to about 4.81% to 4.85% (sources differ). A December hike is fully priced (CME FedWatch). The S&P 500 rose 5.60% on the week (TradingKey). SMH moved more than 2% on three days: November 23 (+15.03%, book +1.49% against SPY +4.71%), November 24 (-7.26%, book +2.41% against SPY -0.49%), and November 27 (+4.17%, book +0.48% against SPY +1.62%). The book moved against SMH on November 24 and lagged SPY on both up days.
+
+#### Lesson: None This Week
+
+The book trailed a chip-led rebound and outran SPY on the chip down day, which is the known tilt written into the baseline. Nothing new.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| PGR | ✅ Intact | Rose with insurers on rotation. No company news. October facts stand: policies in force +6%, combined ratio 91.2. November results mid-December. |
+| TJX | ✅ Intact | Rose with Ross and Burlington on Burlington's report. No company news. Q3 comps +4% and the raised full-year comp guide stand. |
+| ISRG | ✅ Intact | Rose with health care; the gap to IHI narrowed to 0.76 points. No procedure, pricing or reimbursement change reported. |
+| NFLX | ✅ Intact | Rebounded with XLC from a multi-year low. No new company news. |
+| MSFT | ✅ Intact | Lagged IGV with the megacaps; outage backlash weighed November 25. Azure facts unchanged since Q1 (+48%). |
+
+#### Things to Watch Next Week
+- **AI tilt.** Nvidia's SEC and DOJ probes and any hyperscaler capex change. A chip rally costs this book SPY ground for factor reasons.
+- **MSFT.** Whether the gap to IGV keeps widening, and any further fallout from the November cloud outage.
+- **TJX.** Holiday-season traffic reads after Black Friday.
+- **PGR.** November results in mid-December, and the annual variable dividend, usually declared in December.
+- **Fed meeting December 8 and 9.** A hike is fully priced; higher rates help PGR's investment income.
+
+---
+
+*Next check-in: ~December 4, 2026 (Week 3). Fed meeting December 8 and 9, PGR November results mid-December.*
 
 ---
 
