@@ -83,6 +83,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 |------|------|----------------|---------|-----------|----------------|-------|---------|
 | W1 | November 20, 2026 | $484.35 | -3.13% | $0.19 | -3.09% | -5.52% | +2.43pp |
 | W2 | November 27, 2026 | $506.66 | +1.33% | $0.19 | +1.37% | -0.25% | +1.62pp |
+| W3 | December 4, 2026 | $483.37 | -3.33% | $0.19 | -3.29% | -0.28% | -3.01pp |
 
 ---
 
@@ -92,6 +93,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 |------|------|-----|-----|------|------|------|
 | W1 | November 20, 2026 | +2.12% | -2.50% | -6.28% | -4.96% | -4.04% |
 | W2 | November 27, 2026 | +5.54% | +0.40% | +1.03% | +2.08% | -2.39% |
+| W3 | December 4, 2026 | +1.14% | -3.05% | -0.98% | -2.86% | -10.87% |
 
 ---
 
@@ -103,6 +105,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 |------|------|------------|------------|-------------|-------------|-------------|--------|
 | W1 | November 20, 2026 | +3.16pp | +1.72pp | -3.63pp | +0.30pp | +1.41pp | 4 of 5 |
 | W2 | November 27, 2026 | +3.15pp | -0.03pp | -0.76pp | +0.28pp | -3.00pp | 2 of 5 |
+| W3 | December 4, 2026 | +1.34pp | -0.01pp | -0.75pp | -5.19pp | -14.98pp | 1 of 5 |
 
 ---
 
@@ -121,6 +124,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 - TJX: last ex-div was November 12, 2026 ($0.48), before entry, so not earned. Next ~Feb 2027.
 - PGR: last quarterly ex-div October 1, 2026 ($0.10); next quarterly ~early January 2027. Watch for the annual variable dividend declaration in December.
 - W2: no ex-dividend date fell between November 21 and November 27.
+- W3: no ex-dividend date fell between November 30 and December 4. MSFT's next ex-date is February 18, 2027 ($0.98, stockanalysis.com).
 
 ---
 
@@ -264,6 +268,75 @@ The book trailed a chip-led rebound and outran SPY on the chip down day, which i
 ---
 
 *Next check-in: ~December 4, 2026 (Week 3). Fed meeting December 8 and 9, PGR November results mid-December.*
+
+### Week 3: December 4, 2026
+
+*Portfolio is 16 days old. All prices are Finnhub quotes stamped December 4, 2026, on all eleven symbols, and match the stockanalysis.com closes to the cent.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % | Sector ETF % | vs. Sector |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|--------------|------------|
+| PGR | $226.58 | $229.16 | $101.14 | +$1.14 | +$0.00 | +$1.14 | +1.14% | KIE -0.20% | +1.34pp |
+| TJX | $143.20 | $138.83 | $96.95 | -$3.05 | +$0.00 | -$3.05 | -3.05% | XRT -3.05% | -0.01pp |
+| ISRG | $425.80 | $421.63 | $99.02 | -$0.98 | +$0.00 | -$0.98 | -0.98% | IHI -0.23% | -0.75pp |
+| NFLX | $59.69 | $57.98 | $97.14 | -$2.86 | +$0.00 | -$2.86 | -2.86% | XLC +2.32% | -5.19pp |
+| MSFT | $504.90 | $450.00 | $89.12 | -$10.88 | +$0.19 | -$10.69 | -10.69% | IGV +4.11% | -14.98pp |
+| **Total** | | | **$483.37** | **-$16.63** | **+$0.19** | **-$16.43** | **-3.29%** | | **1 of 5** |
+
+*Price-only return -3.33%; total return **-3.29%**, down 4.66 points from W2's +1.37%. "vs. Sector" compares price returns, matching the dashboard. No new ex-dividend this week. Cumulative dividends $0.1941.*
+
+**Benchmarks:**
+- SPY: $730.13 to $728.08 = **-0.28%** (-0.03% on the week)
+- Portfolio (total return) vs. SPY: **-3.01 pp behind**
+- Sector scorecard: **1 of 5** positions ahead of their sector ETF (PGR), down from 2 of 5. TJX is 0.01 points behind XRT.
+
+*Two things explain the week. The known AI tilt explains November 30 and December 1, when chips rallied and the book fell. MSFT explains the sector count: it fell 8.69% while IGV rose 3.48%, on OpenAI and AI-spending worries, the opposite of the tilt.*
+
+#### The Week's One Fact
+
+**On November 30 and December 1, when SMH rose 2.08% and 3.99% and SPY 0.63% and 0.84%, the book lost $17.25 (3.40%), three quarters of its $23.29 weekly loss.** MSFT alone lost $8.49 on the week. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**PGR (-4.17% WoW, +1.14% since entry).** Largest move: -3.13% on November 30, after Morgan Stanley cut it to Underweight with a $200 target from $235, citing slowing growth, more competition and a peaking auto insurance cycle (GuruFocus, Kalkine). KIE fell 1.27% and Allstate 2.41% that day. It fell 2.20% on December 1 with KIE down 1.02%. A downgrade is an analyst view, not a company fact. Still the only position ahead of its sector.
+
+**TJX (-3.44% WoW, -3.05% since entry).** Largest move: -3.49% on November 30, with Ross down 3.43% and Burlington 4.97% as off-price retailers fell after Thanksgiving weekend; reports cite rotation into online names on a record Cyber Monday and holiday promotion worries (TradingKey, AAII). No company news. TJX then rose three straight sessions while Ross fell all five. It is even with XRT since entry. Barclays kept its Buy rating, target $186.
+
+**ISRG (-1.99% WoW, -0.98% since entry).** Largest move: -2.88% on December 1, with Stryker down 3.43%, Medtronic 1.72% and IHI 1.24%; no company news found. It fell with medtech and matched IHI on the week, both -1.99%. The gap to IHI is 0.75 points, unchanged from W2.
+
+**NFLX (-4.84% WoW, -2.86% since entry).** Largest move: -3.01% on December 4, while XLC fell 0.55%, Disney rose 0.06% and Spotify 0.10%, so it moved alone. No company cause found: checked company news, Disney, Spotify, XLC and the market wraps, which name only the Nasdaq selloff and valuation debate (TradingKey, MarketBeat). A settlement with DivX over patents is not material. Now 5.19 points behind XLC and near its 52-week low.
+
+**MSFT (-8.69% WoW, -10.87% price since entry).** Largest move: -3.66% on December 4, after the Wall Street Journal reported that OpenAI fell short of its Q4 revenue targets; Oracle fell 9.44% and Nvidia 7.81% (Motley Fool, Benzinga). It fell 1.98% on December 3 after an NSA warning that AI threatens encryption (CNBC via Gotrade), and 2.41% on December 1. IGV rose 3.48% on the week, so this is Microsoft's OpenAI exposure, not software.
+
+#### Macro Context
+
+Shared with Phase 2's Week 30 entry. On December 4 the Wall Street Journal reported OpenAI short of its Q4 revenue targets and Nvidia said its 10-Q would be late; Nvidia fell 7.81% and the S&P 500 about 1.5% (Motley Fool). November payrolls fell 6,000 against about 86,000 expected, and the 10-year yield fell to about 5.02% after topping 5% on December 1 (CNBC). A December 9 hike is more than 94% priced. SMH moved more than 2% on all five days: November 30 (+2.08%, book -1.41% against SPY +0.63%), December 1 (+3.99%, book -2.02% against SPY +0.84%), December 2 (-2.51%, book +0.25% against SPY -0.03%), December 3 (+3.02%, book -0.56% against SPY +0.04%), and December 4 (-6.05%, book -0.93% against SPY -1.50%). The book moved against SMH on the first four days. On December 4 MSFT fell with the AI names.
+
+#### Lesson: None This Week
+
+The book fell while chips rallied, which is the known tilt, and PGR's drop came from an analyst downgrade, not company results. Three weeks is too short to say more about MSFT.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| PGR | ✅ Intact | Morgan Stanley's downgrade is an opinion; no combined ratio, policy count or reserve change. October facts stand. November results mid-December. |
+| TJX | ✅ Intact | Fell with Ross and Burlington after Thanksgiving weekend; no company news. Q3 comps +4% and the raised comp guide stand. |
+| ISRG | ✅ Intact | Fell with medtech and matched IHI on the week. No procedure, pricing or reimbursement change reported. |
+| NFLX | ✅ Intact | Near its 52-week low with no company news. Memberships and revenue facts unchanged since Q3; Q4 report in January. |
+| MSFT | ✅ Intact | Fell on OpenAI growth worries and the AI selloff. Azure (+48% in FY Q1) and backlog unchanged; an AI-spending scare is not a break criterion. |
+
+#### Things to Watch Next Week
+- **MSFT and OpenAI.** Any confirmation of OpenAI's revenue shortfall or a change in Microsoft's AI spending. Azure and backlog, not the price, are the break test.
+- **AI tilt.** Nvidia's delayed 10-Q. A chip rally costs this book SPY ground for factor reasons.
+- **Fed meeting December 8 and 9.** A hike is more than 94% priced; higher rates help PGR's investment income.
+- **PGR.** November results mid-December, and the annual variable dividend, usually declared in December.
+- **TJX.** Holiday-season traffic reads.
+
+---
+
+*Next check-in: ~December 11, 2026 (Week 4). Fed meeting December 8 and 9, PGR November results mid-December.*
 
 ---
 

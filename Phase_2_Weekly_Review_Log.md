@@ -57,6 +57,7 @@
 | W27 | November 13, 2026 | $591.79 | +18.36% | $2.58 | +18.88% | +2.04% | -4.68% | +16.84pp | +23.56pp |
 | W28 | November 20, 2026 | $531.57 | +6.32% | $2.71 | +6.86% | -6.69% | -14.70% | +13.55pp | +21.56pp |
 | W29 | November 27, 2026 | $559.56 | +11.92% | $2.71 | +12.46% | -1.49% | -8.73% | +13.94pp | +21.19pp |
+| W30 | December 4, 2026 | $580.62 | +16.13% | $3.43 | +16.81% | -1.52% | -8.25% | +18.33pp | +25.07pp |
 
 *W1 MU/LLY/LMT/SPY confirmed; CEG/MA/QQQ estimated. W3 QQQ: May 28 confirmed close; May 29 close unconfirmed. W4 all closes confirmed (June 5, 2026). W5, W6, W7, and W8 all closes confirmed (July 3 was the Independence Day market holiday, so W8 reflects the July 2 close — the freshest data available). **Correction note (W8):** an earlier pass at this week's numbers used $236.50 for CEG, which was actually the July 1 close, not July 2. The confirmed July 2 close is $239.25. This has been corrected before appending — nothing above this line was affected. "Total Return %" includes dividends received; "vs. SPY/QQQ" columns compare total return against the benchmarks' price change. Cumulative dividends: CEG $0.14 (ex-div May 15) from W1 onward; LMT $0.68 (ex-div June 1) added in W4; LLY $0.18 (ex-div May 15) caught and added in W5 — total $1.00. MU/MA had no ex-dividend dates inside the holding period. See the Dividend Ledger below for the running record.*
 
@@ -99,6 +100,7 @@
 | W27 | November 13, 2026 | -1.79% | +52.77% | -11.05% | +18.31% | +33.57% |
 | W28 | November 20, 2026 | -24.99% | +42.57% | -24.64% | +12.25% | +26.38% |
 | W29 | November 27, 2026 | -18.37% | +47.36% | -24.42% | +20.27% | +34.74% |
+| W30 | December 4, 2026 | -8.26% | +50.71% | -21.26% | +24.48% | +34.96% |
 
 *W1 CEG and MA are estimated prices. W5–W8 all confirmed. (Position table shows price-only % return from entry; dividends are captured separately in the Dividend Ledger and the total-return columns of the Cumulative Performance Tracker.)*
 
@@ -122,7 +124,8 @@
 | October 14, 2026 | MU | $0.15 | 0.12617 | $0.02 | Earned (held through ex-date). second MU dividend of Phase 2 |
 | November 13, 2026 | LLY | $1.73 | 0.10583 | $0.18 | Earned (held through ex-date). third LLY dividend of Phase 2 |
 | November 16, 2026 | CEG | $0.4265 | 0.31744 | $0.14 | Earned (held through ex-date). third CEG dividend of Phase 2 |
-| **Total to date** | | | | **$2.71** | |
+| December 1, 2026 | LMT | $3.60 | 0.19849 | $0.71 | Earned (held through ex-date). third LMT dividend of Phase 2, first at the raised rate |
+| **Total to date** | | | | **$3.43** | |
 
 **Upcoming / expected** (confirm dates closer to time):
 - CEG: next quarterly ex-div **Aug 18, 2026** ($0.4265, record Aug 18, pay Sept 4) — declared and confirmed W13, falls in W15. Adds ~$0.14, taking cumulative to ~$1.52.
@@ -136,6 +139,8 @@
 - CEG: **Nov 16, 2026 ex-div earned** ($0.4265, record Nov 16, pay Dec 4, company release October 30), added in W28: +$0.1354, cumulative $2.5791 to $2.7145. Next quarterly ex-div ~Feb 2027 ($0.4265 est.).
 - LMT: **W28 note.** stockanalysis.com lists the $3.60 dividend with ex-date and record date December 1, pay December 31. It lands in W30: about $0.71 on 0.19849 shares.
 - W29: no ex-dividend date fell between November 21 and November 27. LMT's $3.60 (ex-date December 1) is next, in W30.
+- LMT: **Dec 1, 2026 ex-div earned** ($3.60, record Dec 1, pay Dec 31, per stockanalysis.com), added in W30: +$0.7146, cumulative $2.7145 to $3.4291. Next quarterly ex-div ~Mar 2027 ($3.60 est.).
+- MA: Mastercard raised its quarterly dividend 15% to **$1.00**, record date January 8, 2027, pay February 9 (company release, December 1; stockanalysis.com lists the ex-date as January 8). About $0.20 on 0.20202 shares, in the week ending January 8.
 
 **Note on scale:** Over a 6-month buy-and-hold, total dividends across the book will likely land around $4–6 — roughly 1% of invested capital, driven almost entirely by LMT and CEG. Small, but it's the correct way to measure, and for the "boring quality anchor" (LMT) it's part of the actual thesis (23+ years of dividend growth).
 
@@ -2246,6 +2251,77 @@ MU and CEG jumping and falling together on Nvidia news is the AI-spending factor
 ---
 
 *Next check-in: ~December 4, 2026 (Week 30). LMT ex-dividend December 1, LLY Innovation Day December 7, Fed meeting December 8 and 9, continuing resolution expires December 11, MU earnings December 17.*
+
+### Week 30: December 4, 2026
+
+*Portfolio is 207 days old. All prices are Finnhub quotes stamped December 4, 2026, on all seven symbols, and match the stockanalysis.com closes to the cent.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|
+| MU | $792.53 | $727.08 | $91.74 | -$8.25 | +$0.04 | -$8.21 | -8.21% |
+| LLY | $944.90 | $1,424.07 | $150.71 | +$50.71 | +$0.55 | +$51.26 | +51.26% |
+| CEG | $315.02 | $248.05 | $78.74 | -$21.26 | +$0.41 | -$20.85 | -20.85% |
+| LMT | $503.78 | $627.11 | $124.48 | +$24.48 | +$2.08 | +$26.56 | +26.56% |
+| MA | $495.00 | $668.06 | $134.96 | +$34.96 | +$0.35 | +$35.31 | +35.31% |
+| **Total** | | | **$580.62** | **+$80.63** | **+$3.43** | **+$84.06** | **+16.81%** |
+
+*Price-only return +16.13%; total return **+16.81%**, up 4.35 points from W29's +12.46%. New ex-dividend: LMT $3.60 on December 1, +$0.7146 on 0.19849 shares. Cumulative dividends $3.4291.*
+
+**Benchmarks:**
+- SPY: $739.30 to $728.08 = **-1.52%** (-0.03% on the week)
+- QQQ: $713.29 to $654.41 = **-8.25%** (+0.53% on the week)
+- Portfolio (total return) vs. SPY: **+18.33 pp ahead**
+- Portfolio (total return) vs. QQQ: **+25.07 pp ahead**
+
+*The book rose and the benchmarks were flat. It gained 4.35 points from entry against SPY's -0.03 and QQQ's +0.48, so the SPY lead widened 4.39 points and the QQQ lead 3.88. MU supplied about half of the gain.*
+
+#### The Week's One Fact
+
+**MU added $15.93 from November 30 to December 3, then gave back $4.29 on December 4, ending the week up $10.11, about half the book's $21.06 price gain.** On December 4 the book lost $3.69: MU and CEG lost $9.19, while LLY and LMT added $5.26. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**MU (+12.39% WoW, -8.26% price).** Largest move: +6.73% on November 30, when SMH rose 2.08% in a broad chip rebound (Benzinga). It rose 5.96% on December 1 after CEO Sanjay Mehrotra said memory supply will be tighter in 2027 and 2028 than in 2026, and 5.78% on December 3 after Goldman Sachs upgraded it to Buy (FX Leaders). It fell 4.47% on December 4 with SMH down 6.05% on the OpenAI and Nvidia reports.
+
+**LLY (+2.28% WoW, +50.71% price).** Largest move: +2.44% on December 2, when UBS raised its target to $1,720 from $1,625 (Yahoo Finance) and XLV rose 1.69% as health care led the S&P 500. It rose 2.38% on December 4 with XLV up 1.57%. Both big days came with the sector; the UBS note is an analyst view, not company news. Lilly's investor meeting is December 7.
+
+**CEG (+4.18% WoW, -21.26% price).** Largest move: -5.86% on December 4, with GE Vernova down 6.68%, Talen 4.39% and Vistra 3.49% as SMH fell 6.05% on the OpenAI revenue report and Nvidia's filing delay (Motley Fool). It rose 5.73% on December 1 with Vistra up 3.26% and GE Vernova 3.41% in the AI rebound. No company news; it traded with the AI-power group, not XLU (+1.55% on the week).
+
+**LMT (+3.50% WoW, +24.48% price).** Largest move: +1.92% on December 3, when Northrop rose 3.54% and ITA 1.42%; no company news found. It fell 1.87% on December 1, its ex-dividend day ($3.60, about 0.58% of the price), while ITA rose 1.32%; no other cause found. Lockheed is reportedly seeking a decade-long F-35 purchase framework (GuruFocus). It rose with the primes on the week: ITA +3.99%, RTX +3.92%.
+
+**MA (+0.16% WoW, +34.96% price).** Largest move: +1.63% on December 2, the day after Mastercard raised its quarterly dividend 15% to $1.00 and approved a $16B buyback (company release, Business Wire, December 1). Visa rose 1.92% the same day, so the group moved too. MA and Visa were flat on the week (+0.16% and +0.33%). The new dividend's ex-date is January 8.
+
+#### Macro Context
+
+December 4 decided the week. The Wall Street Journal reported that OpenAI fell short of its internal Q4 revenue targets, and Semafor reported that Nvidia would delay its 10-Q; after the close Nvidia confirmed the delay, citing control weaknesses tied to the board inquiry into its CEO (Motley Fool, Stocktitan). Nvidia fell 7.81%, Oracle 9.44% and the S&P 500 about 1.5%, while the equal-weight S&P 500 barely moved. November payrolls fell 6,000 against about 86,000 expected, unemployment 4.0% (BLS via CNBC); the 10-year yield fell 6 basis points to about 5.02% after topping 5% on December 1. A December 9 hike is still more than 94% priced (CNBC). Earlier, chips rallied November 30, December 1 and December 3, and the S&P 500 closed November down 3.1%, its worst November since 2008 (24/7 Wall St.). No Brent settle for the week was found; Brent fell nearly 19% in November (Nation Thailand).
+
+#### Lesson: None This Week
+
+MU and CEG rising and falling together on AI news is the W24 amendment to Lesson 5 again, and LLY, LMT and MA moved with their groups. Nothing new.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| MU | ⚠️ Pressured | CEO says memory stays tighter in 2027 and 2028; Goldman upgraded to Buy. BNP's oversupply call is untested until December 17 earnings. No break criterion met. Fab 11E, no update found. |
+| LLY | ✅ Intact | Rose with XLV; UBS raised its target. No company news. Investor meeting December 7. |
+| CEG | ✅ Intact | Traded with the AI-power group in both directions. No company news. No hyperscaler walked back power commitments. |
+| LMT | ⚠️ Pressured | Flag stays: continuing resolution expires December 11, no deal reported. Rose with the defense primes. $3.60 dividend earned. |
+| MA | ✅ Intact | Raised the dividend 15% to $1.00 and approved a $16B buyback. Moved with Visa. No interchange action or volume migration. |
+
+#### Things to Watch Next Week
+- **Fed meeting December 8 and 9.** A 25 basis point hike is more than 94% priced despite the payroll drop.
+- **Defense budget.** The continuing resolution expires December 11; no deal or new stopgap reported as of December 4.
+- **LLY investor meeting December 7.** Pipeline and 2027 guidance.
+- **MU.** Buyback resumption reported for December 9 (one source says December 17), and earnings December 17.
+- **Nvidia and OpenAI.** The delayed 10-Q and any hyperscaler capex change. Capex cuts, not price moves, are the break test for MU and CEG.
+- **Dividend.** MA $1.00, ex-date and record date January 8 (stockanalysis.com, company release): about $0.20.
+
+---
+
+*Next check-in: ~December 11, 2026 (Week 31). LLY investor meeting December 7, Fed meeting December 8 and 9, continuing resolution expires December 11, MU earnings December 17, MA ex-dividend January 8.*
 
 ---
 
