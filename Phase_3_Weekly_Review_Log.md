@@ -84,6 +84,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | W1 | November 20, 2026 | $484.35 | -3.13% | $0.19 | -3.09% | -5.52% | +2.43pp |
 | W2 | November 27, 2026 | $506.66 | +1.33% | $0.19 | +1.37% | -0.25% | +1.62pp |
 | W3 | December 4, 2026 | $483.37 | -3.33% | $0.19 | -3.29% | -0.28% | -3.01pp |
+| W4 | December 11, 2026 | $478.28 | -4.34% | $0.19 | -4.31% | -3.40% | -0.90pp |
 
 ---
 
@@ -94,6 +95,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | W1 | November 20, 2026 | +2.12% | -2.50% | -6.28% | -4.96% | -4.04% |
 | W2 | November 27, 2026 | +5.54% | +0.40% | +1.03% | +2.08% | -2.39% |
 | W3 | December 4, 2026 | +1.14% | -3.05% | -0.98% | -2.86% | -10.87% |
+| W4 | December 11, 2026 | -1.48% | -5.63% | -5.43% | +3.69% | -12.87% |
 
 ---
 
@@ -106,6 +108,7 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 | W1 | November 20, 2026 | +3.16pp | +1.72pp | -3.63pp | +0.30pp | +1.41pp | 4 of 5 |
 | W2 | November 27, 2026 | +3.15pp | -0.03pp | -0.76pp | +0.28pp | -3.00pp | 2 of 5 |
 | W3 | December 4, 2026 | +1.34pp | -0.01pp | -0.75pp | -5.19pp | -14.98pp | 1 of 5 |
+| W4 | December 11, 2026 | +5.10pp | -1.03pp | -3.11pp | -1.43pp | -13.03pp | 1 of 5 |
 
 ---
 
@@ -125,6 +128,8 @@ Average pairwise correlation 0.16 (Phase 2: -0.05). Volatility rule (half positi
 - PGR: last quarterly ex-div October 1, 2026 ($0.10); next quarterly ~early January 2027. Watch for the annual variable dividend declaration in December.
 - W2: no ex-dividend date fell between November 21 and November 27.
 - W3: no ex-dividend date fell between November 30 and December 4. MSFT's next ex-date is February 18, 2027 ($0.98, stockanalysis.com).
+- W4: no ex-dividend date fell between December 7 and December 11.
+- PGR: on December 4 the board declared a **$10.00 annual dividend** and a **$0.25 quarterly dividend** (up 150% from $0.10), both payable January 14, 2027, to holders of record January 7, 2027 (company release, December 7). Together $10.25 per share, about $4.52 on 0.44135 shares, in the week ending January 8 if the ex-date matches the record date. Confirm the ex-date before booking. The board plans to keep $0.25 quarterly through 2027.
 
 ---
 
@@ -337,6 +342,75 @@ The book fell while chips rallied, which is the known tilt, and PGR's drop came 
 ---
 
 *Next check-in: ~December 11, 2026 (Week 4). Fed meeting December 8 and 9, PGR November results mid-December.*
+
+### Week 4: December 11, 2026
+
+*Portfolio is 23 days old. All prices are Finnhub quotes stamped December 11, 2026, on all eleven symbols, and match the stockanalysis.com closes to the cent.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % | Sector ETF % | vs. Sector |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|--------------|------------|
+| PGR | $226.58 | $223.23 | $98.52 | -$1.48 | +$0.00 | -$1.48 | -1.48% | KIE -6.58% | +5.10pp |
+| TJX | $143.20 | $135.14 | $94.37 | -$5.63 | +$0.00 | -$5.63 | -5.63% | XRT -4.60% | -1.03pp |
+| ISRG | $425.80 | $402.67 | $94.57 | -$5.43 | +$0.00 | -$5.43 | -5.43% | IHI -2.32% | -3.11pp |
+| NFLX | $59.69 | $61.89 | $103.69 | +$3.69 | +$0.00 | +$3.69 | +3.69% | XLC +5.11% | -1.43pp |
+| MSFT | $504.90 | $439.91 | $87.12 | -$12.88 | +$0.19 | -$12.69 | -12.69% | IGV +0.15% | -13.03pp |
+| **Total** | | | **$478.28** | **-$21.72** | **+$0.19** | **-$21.53** | **-4.31%** | | **1 of 5** |
+
+*Price-only return -4.34%; total return **-4.31%**, down 1.02 points from W3's -3.29%. "vs. Sector" compares price returns, matching the dashboard. No new ex-dividend this week; Progressive declared $10.25 per share in dividends with a January 7 record date (see the Dividend Ledger). Cumulative dividends $0.1941.*
+
+**Benchmarks:**
+- SPY: $730.13 to $705.29 = **-3.40%** (-3.13% on the week)
+- Portfolio (total return) vs. SPY: **-0.90 pp behind**
+- Sector scorecard: **1 of 5** positions ahead of their sector ETF (PGR), unchanged from W3.
+
+*The SPY comparison explains the week: the book fell 1.05% while SPY fell 3.13%, closing 2.11 points of the gap. The known AI tilt helped on December 7 and 9, when the book moved against SMH, and NFLX rose on its own news. The sector count did not change.*
+
+#### The Week's One Fact
+
+**December 10 cost the book $11.90, more than twice its $5.09 weekly loss; NFLX was the only position up for the week, +$6.55.** On December 7 and 9, when SMH fell 3.96% and then rose 3.04%, the book rose 0.37% and then fell 1.06%, the opposite way each time. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**PGR (-2.59% WoW, -1.48% since entry).** Largest move: -1.80% on December 11, when KIE fell 2.17%, Allstate 3.64% and Travelers 2.85%; one report ties the drop to Allstate's November catastrophe losses of about $485M, above estimates (Finexus; no Allstate release found). Progressive declared a $10.00 annual dividend and raised its quarterly dividend 150% to $0.25 (company release, December 7). KIE fell 6.39% on the week, so PGR's lead over its sector widened to 5.10 points.
+
+**TJX (-2.66% WoW, -5.63% since entry).** Largest move: -3.34% on December 10, with Ross down 2.58%, Burlington 3.56% and XRT 2.18% in the broad CPI-day selloff. No company news found. It rose 1.60% on December 11 with Burlington up 3.06%. Ross fell 7.17% on the week, more than TJX. TJX is 1.03 points behind XRT.
+
+**ISRG (-4.50% WoW, -5.43% since entry).** Largest move: -4.12% on December 10, with Stryker down 3.56%, Medtronic 3.38% and IHI 2.67% in the broad selloff. It fell 2.49% on December 9 while IHI fell 1.39%, as coverage revisited instrument price cuts starting in the first half of 2027 (Yahoo Finance); that is the 3% to 5% cut disclosed in October, not a new one. Now 3.11 points behind IHI.
+
+**NFLX (+6.74% WoW, +3.69% since entry).** Largest move: +3.17% on December 11, on reports that it won U.S. streaming rights to the 2030 and 2034 men's World Cups for about $3.5B, beating Fox and Amazon (Motley Fool); neither Netflix nor FIFA has confirmed it. Disney fell 0.54% and Spotify 0.29% that day, so it moved alone. Piper Sandler cut it to Neutral, target $70 from $78. The gap to XLC narrowed to 1.43 points.
+
+**MSFT (-2.24% WoW, -12.87% price since entry).** Largest move: +3.99% on December 8, when Brad Smith asked Congress for AI safety legislation and IGV rose 3.94% in a software rebound (Motley Fool, GuruFocus). It fell 3.98% on December 9, with IGV down 1.38%, on reports that the EU named Azure a Digital Markets Act gatekeeper and an analyst note on an outage and Copilot (GuruFocus). It fell 3.56% on December 10 with IGV. Still 13.03 points behind IGV.
+
+#### Macro Context
+
+Shared with Phase 2's Week 31 entry. December 10 decided the week: November CPI rose 3.7% on the year, core 2.9% (in line), Nscale paused an AI data center for lack of funding, Nvidia fell 5.46% after its delayed 10-Q flagged possibly material export penalties, and the S&P 500 fell 2.91% with all 11 sectors lower (AP, Motley Fool, Yahoo Finance). On December 9 the Fed raised rates 25 basis points and projected two more hikes in 2027. Brent fell 6.0% to $84.77 on December 11. SMH moved more than 2% on four days: December 7 (-3.96%, book +0.37% against SPY -0.95%), December 9 (+3.04%, book -1.06% against SPY +0.05%), December 10 (-5.11%, book -2.45% against SPY -2.93%), and December 11 (+3.27%, book +0.88% against SPY +0.25%). The book moved against SMH on December 7 and 9, and with the market on the two broad days.
+
+#### Lesson: None This Week
+
+The book beat SPY on the week by falling less on a broad down day and on NFLX's World Cup report; no company result changed. Four weeks is too short to say more.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| PGR | ✅ Intact | Declared a $10.00 annual dividend and raised the quarterly 150% to $0.25. Fell with insurers. November results expected December 16 (one source). |
+| TJX | ✅ Intact | Fell with Ross and Burlington in the CPI-day selloff. No company news. Q3 comps +4% and the raised comp guide stand. |
+| ISRG | ✅ Intact | Instrument price cuts start in the first half of 2027, within the guided 3% to 5%. Fell with medtech. No procedure or share change reported. |
+| NFLX | ✅ Intact | The reported World Cup rights win is a content deal, not an acquisition, and unconfirmed. No membership or revenue change. Q4 report in January. |
+| MSFT | ✅ Intact | The EU gatekeeper designation and an outage note are not break criteria. Azure (+48% in FY Q1) and backlog unchanged. FY Q2 report late January. |
+
+#### Things to Watch Next Week
+- **PGR.** November results, expected December 16 (one source, unconfirmed), and the dividend: $10.25 per share, record date January 7, about $4.52 on 0.44135 shares.
+- **AI tilt.** Micron reports December 17; a chip rally costs this book SPY ground for factor reasons.
+- **MSFT.** Any follow-through on the EU designation or AI-spending news. Azure and backlog, not the price, are the break test.
+- **NFLX.** Confirmation of the World Cup rights and their cost.
+- **TJX.** Holiday traffic reads.
+
+---
+
+*Next check-in: ~December 18, 2026 (Week 5). PGR November results ~December 16, Micron earnings December 17 (AI tilt), markets closed December 25, PGR dividend record date January 7.*
 
 ---
 

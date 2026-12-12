@@ -58,6 +58,7 @@
 | W28 | November 20, 2026 | $531.57 | +6.32% | $2.71 | +6.86% | -6.69% | -14.70% | +13.55pp | +21.56pp |
 | W29 | November 27, 2026 | $559.56 | +11.92% | $2.71 | +12.46% | -1.49% | -8.73% | +13.94pp | +21.19pp |
 | W30 | December 4, 2026 | $580.62 | +16.13% | $3.43 | +16.81% | -1.52% | -8.25% | +18.33pp | +25.07pp |
+| W31 | December 11, 2026 | $567.45 | +13.49% | $3.43 | +14.18% | -4.60% | -10.20% | +18.78pp | +24.37pp |
 
 *W1 MU/LLY/LMT/SPY confirmed; CEG/MA/QQQ estimated. W3 QQQ: May 28 confirmed close; May 29 close unconfirmed. W4 all closes confirmed (June 5, 2026). W5, W6, W7, and W8 all closes confirmed (July 3 was the Independence Day market holiday, so W8 reflects the July 2 close — the freshest data available). **Correction note (W8):** an earlier pass at this week's numbers used $236.50 for CEG, which was actually the July 1 close, not July 2. The confirmed July 2 close is $239.25. This has been corrected before appending — nothing above this line was affected. "Total Return %" includes dividends received; "vs. SPY/QQQ" columns compare total return against the benchmarks' price change. Cumulative dividends: CEG $0.14 (ex-div May 15) from W1 onward; LMT $0.68 (ex-div June 1) added in W4; LLY $0.18 (ex-div May 15) caught and added in W5 — total $1.00. MU/MA had no ex-dividend dates inside the holding period. See the Dividend Ledger below for the running record.*
 
@@ -101,6 +102,7 @@
 | W28 | November 20, 2026 | -24.99% | +42.57% | -24.64% | +12.25% | +26.38% |
 | W29 | November 27, 2026 | -18.37% | +47.36% | -24.42% | +20.27% | +34.74% |
 | W30 | December 4, 2026 | -8.26% | +50.71% | -21.26% | +24.48% | +34.96% |
+| W31 | December 11, 2026 | -4.51% | +45.50% | -28.28% | +21.15% | +33.60% |
 
 *W1 CEG and MA are estimated prices. W5–W8 all confirmed. (Position table shows price-only % return from entry; dividends are captured separately in the Dividend Ledger and the total-return columns of the Cumulative Performance Tracker.)*
 
@@ -141,6 +143,7 @@
 - W29: no ex-dividend date fell between November 21 and November 27. LMT's $3.60 (ex-date December 1) is next, in W30.
 - LMT: **Dec 1, 2026 ex-div earned** ($3.60, record Dec 1, pay Dec 31, per stockanalysis.com), added in W30: +$0.7146, cumulative $2.7145 to $3.4291. Next quarterly ex-div ~Mar 2027 ($3.60 est.).
 - MA: Mastercard raised its quarterly dividend 15% to **$1.00**, record date January 8, 2027, pay February 9 (company release, December 1; stockanalysis.com lists the ex-date as January 8). About $0.20 on 0.20202 shares, in the week ending January 8.
+- W31: no ex-dividend date fell between December 7 and December 11. MA's $1.00 (ex-date January 8) is next; MU's next quarterly ex-date is expected around mid-January.
 
 **Note on scale:** Over a 6-month buy-and-hold, total dividends across the book will likely land around $4–6 — roughly 1% of invested capital, driven almost entirely by LMT and CEG. Small, but it's the correct way to measure, and for the "boring quality anchor" (LMT) it's part of the actual thesis (23+ years of dividend growth).
 
@@ -2322,6 +2325,76 @@ MU and CEG rising and falling together on AI news is the W24 amendment to Lesson
 ---
 
 *Next check-in: ~December 11, 2026 (Week 31). LLY investor meeting December 7, Fed meeting December 8 and 9, continuing resolution expires December 11, MU earnings December 17, MA ex-dividend January 8.*
+
+### Week 31: December 11, 2026
+
+*Portfolio is 214 days old. All prices are Finnhub quotes stamped December 11, 2026, on all seven symbols, and match the stockanalysis.com closes to the cent.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|
+| MU | $792.53 | $756.75 | $95.48 | -$4.51 | +$0.04 | -$4.47 | -4.47% |
+| LLY | $944.90 | $1,374.86 | $145.50 | +$45.50 | +$0.55 | +$46.05 | +46.05% |
+| CEG | $315.02 | $225.93 | $71.72 | -$28.28 | +$0.41 | -$27.87 | -27.87% |
+| LMT | $503.78 | $610.34 | $121.15 | +$21.15 | +$2.08 | +$23.23 | +23.23% |
+| MA | $495.00 | $661.33 | $133.60 | +$33.60 | +$0.35 | +$33.95 | +33.95% |
+| **Total** | | | **$567.45** | **+$67.46** | **+$3.43** | **+$70.89** | **+14.18%** |
+
+*Price-only return +13.49%; total return **+14.18%**, down 2.63 points from W30's +16.81%. No new ex-dividend this week. Cumulative dividends $3.4291.*
+
+**Benchmarks:**
+- SPY: $739.30 to $705.29 = **-4.60%** (-3.13% on the week)
+- QQQ: $713.29 to $640.57 = **-10.20%** (-2.11% on the week)
+- Portfolio (total return) vs. SPY: **+18.78 pp ahead**
+- Portfolio (total return) vs. QQQ: **+24.37 pp ahead**
+
+*All three fell. The book lost 2.63 points from entry against SPY's 3.08 and QQQ's 1.95, so the SPY lead widened 0.45 points and the QQQ lead narrowed 0.70. CEG and LLY supplied most of the loss.*
+
+#### The Week's One Fact
+
+**December 10 cost the book $13.98, more than its whole $13.17 weekly loss, and all five positions fell that day.** MU was the only gainer for the week (+$3.74) after swinging -$6.18 on December 7, +$9.33 on December 9 and +$5.93 on December 11. CEG lost the most, $7.02. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**MU (+4.08% WoW, -4.51% price).** Largest move: +11.11% on December 9, when a CHIPS Act condition barring buybacks expired and SMH rose 3.04% (Motley Fool, GuruFocus). It fell 6.73% on December 7 after Bernstein cut it to Market Perform, target $760 from $1,300, calling a DRAM price peak (CNBC); SanDisk fell 11.35% and SMH 3.96%. It rose 6.62% on December 11 after shipping a new memory chip for AI-powered cars, with SMH up 3.27% (Motley Fool).
+
+**LLY (-3.46% WoW, +45.50% price).** Largest move: -2.68% on December 10, when XLV fell 2.27% and all 11 S&P 500 sectors fell on CPI day (AP, FX Broker Trust). Sector, not company news. At its December 7 Innovation Day, retatrutide cut weight 25.7% against Zepbound's 20.3% over 80 weeks in TRIUMPH-5, with more dropouts for side effects (7.9% vs. 3.9%); filing by Q1 2027 (Yahoo Finance, Startup Fortune). The stock rose 0.31% that day. No 2027 guidance until January.
+
+**CEG (-8.92% WoW, -28.28% price).** Largest move: -3.78% on December 10, after Nvidia-backed Nscale paused a West Virginia data center for Anthropic while it seeks funding (Motley Fool); GE Vernova fell 6.71%, Talen 5.44% and Vistra 3.96%. It fell 3.10% on December 11 to a 52-week low (GuruFocus), with Vistra down 4.69% and XLU 2.50%; the wraps checked name no cause for the utility drop. No Constellation news. AI-power selling, not company facts.
+
+**LMT (-2.67% WoW, +21.15% price).** Largest move: -1.41% on December 7, with ITA down 1.68% and Northrop 2.00% as the S&P 500 fell 1.02%; no company news. It fell 1.30% on December 11, when Brent fell 6.0% to $84.77 on hopes the Iran war could end (Stocktitan, Motley Fool) and ITA rose 1.27%; no company cause found. Congress passed a stopgap on December 11 funding defense at fiscal 2026 levels through March 19, 2027 (Breaking Defense).
+
+**MA (-1.01% WoW, +33.60% price).** Largest move: -1.97% on December 10, with Visa down 2.09%, American Express 3.06% and XLF 2.72%, as large banks neared bear-market territory on tighter credit and the Fed's hawkish projections (Motley Fool). Same group, same day: sector, not Mastercard news. Visa fell 0.36% on the week.
+
+#### Macro Context
+
+December 10 decided the week. November CPI rose 3.7% from a year earlier; core rose 0.2% for the month and 2.9% on the year, in line, while gasoline fell 8.6% (24/7 Wall St., CoinDesk). The same day Nscale paused its Anthropic data center and Nvidia fell 5.46% after its delayed 10-Q, filed late December 9, said export penalties "could be material" (Yahoo Finance). The S&P 500 fell 2.91% with all 11 sectors lower (AP). On December 9 the Fed raised rates 25 basis points to 4.00% to 4.25%, 12-0, and projected two more hikes in 2027; the S&P 500 was flat (Yahoo Finance). December 7 fell 1.02% on Nvidia and Tesla (Portfolio Terminal). December 11 rose 0.28% as Brent fell 6.0% to $84.77. The 10-year yield ended near 4.9% (sources give 4.89% and 4.92%). SPY fell 3.13% on the week.
+
+#### Lesson: None This Week
+
+MU and CEG moving on AI-spending news is the W24 amendment to Lesson 5 again, and LLY, LMT and MA fell with their groups on a broad down day. Nothing new.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| MU | ⚠️ Pressured | Bernstein's downgrade, like BNP's, is an analyst forecast; the buyback restriction ended December 9. No break criterion met. Fab 11E: no update found since early November. December 17 earnings test the price-peak calls. |
+| LLY | ✅ Intact | Retatrutide beat Zepbound 25.7% to 20.3% in TRIUMPH-5; filing by Q1 2027. Fell with XLV. 2027 guidance in January. |
+| CEG | ✅ Intact | At a 52-week low on AI-power selling. Nscale's pause is a developer's financing problem, not a hyperscaler walking back a Constellation power deal. No company news. |
+| LMT | ⚠️ Pressured | Shutdown avoided: stopgap funds defense at fiscal 2026 levels through March 19; a $235B supplemental failed. Flat funding is not a budget reversal, but growth is still unfunded. Flag stays. |
+| MA | ✅ Intact | Fell with Visa and financials on December 10. No interchange action or volume migration. $1.00 dividend ex-date January 8. |
+
+#### Things to Watch Next Week
+- **MU earnings December 17**, confirmed. DRAM pricing and 2027 to 2028 supply plans are the test of the Bernstein and BNP peak calls; watch whether buybacks resume.
+- **AI financing.** Nvidia's export-penalty disclosure and any more paused data center projects. Hyperscaler capex cuts, not price moves, are the break test for MU and CEG.
+- **Defense budget.** The next funding deadline is March 19, 2027; watch for a renewed defense supplemental.
+- **Fed.** Projections show two more hikes in 2027; the next meeting is in late January.
+- **Dividend.** MA $1.00, ex-date January 8: about $0.20.
+
+---
+
+*Next check-in: ~December 18, 2026 (Week 32). MU earnings December 17. Markets close December 25, so Week 33 will use the December 24 close. MA ex-dividend January 8.*
 
 ---
 
