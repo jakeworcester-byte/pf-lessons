@@ -59,6 +59,7 @@
 | W29 | November 27, 2026 | $559.56 | +11.92% | $2.71 | +12.46% | -1.49% | -8.73% | +13.94pp | +21.19pp |
 | W30 | December 4, 2026 | $580.62 | +16.13% | $3.43 | +16.81% | -1.52% | -8.25% | +18.33pp | +25.07pp |
 | W31 | December 11, 2026 | $567.45 | +13.49% | $3.43 | +14.18% | -4.60% | -10.20% | +18.78pp | +24.37pp |
+| W32 | December 18, 2026 | $579.39 | +15.88% | $3.43 | +16.57% | -1.61% | -4.96% | +18.18pp | +21.53pp |
 
 *W1 MU/LLY/LMT/SPY confirmed; CEG/MA/QQQ estimated. W3 QQQ: May 28 confirmed close; May 29 close unconfirmed. W4 all closes confirmed (June 5, 2026). W5, W6, W7, and W8 all closes confirmed (July 3 was the Independence Day market holiday, so W8 reflects the July 2 close — the freshest data available). **Correction note (W8):** an earlier pass at this week's numbers used $236.50 for CEG, which was actually the July 1 close, not July 2. The confirmed July 2 close is $239.25. This has been corrected before appending — nothing above this line was affected. "Total Return %" includes dividends received; "vs. SPY/QQQ" columns compare total return against the benchmarks' price change. Cumulative dividends: CEG $0.14 (ex-div May 15) from W1 onward; LMT $0.68 (ex-div June 1) added in W4; LLY $0.18 (ex-div May 15) caught and added in W5 — total $1.00. MU/MA had no ex-dividend dates inside the holding period. See the Dividend Ledger below for the running record.*
 
@@ -103,6 +104,7 @@
 | W29 | November 27, 2026 | -18.37% | +47.36% | -24.42% | +20.27% | +34.74% |
 | W30 | December 4, 2026 | -8.26% | +50.71% | -21.26% | +24.48% | +34.96% |
 | W31 | December 11, 2026 | -4.51% | +45.50% | -28.28% | +21.15% | +33.60% |
+| W32 | December 18, 2026 | +1.75% | +39.17% | -13.13% | +19.33% | +32.28% |
 
 *W1 CEG and MA are estimated prices. W5–W8 all confirmed. (Position table shows price-only % return from entry; dividends are captured separately in the Dividend Ledger and the total-return columns of the Cumulative Performance Tracker.)*
 
@@ -144,6 +146,8 @@
 - LMT: **Dec 1, 2026 ex-div earned** ($3.60, record Dec 1, pay Dec 31, per stockanalysis.com), added in W30: +$0.7146, cumulative $2.7145 to $3.4291. Next quarterly ex-div ~Mar 2027 ($3.60 est.).
 - MA: Mastercard raised its quarterly dividend 15% to **$1.00**, record date January 8, 2027, pay February 9 (company release, December 1; stockanalysis.com lists the ex-date as January 8). About $0.20 on 0.20202 shares, in the week ending January 8.
 - W31: no ex-dividend date fell between December 7 and December 11. MA's $1.00 (ex-date January 8) is next; MU's next quarterly ex-date is expected around mid-January.
+- W32: no ex-dividend date fell between December 14 and December 18.
+- MU: declared **$0.15** on December 17, record date December 28, 2026, pay January 13, 2027 (company release). About $0.02 on 0.12617 shares. If the ex-date matches the record date it lands in the week ending December 31 (W34). Confirm the ex-date before booking.
 
 **Note on scale:** Over a 6-month buy-and-hold, total dividends across the book will likely land around $4–6 — roughly 1% of invested capital, driven almost entirely by LMT and CEG. Small, but it's the correct way to measure, and for the "boring quality anchor" (LMT) it's part of the actual thesis (23+ years of dividend growth).
 
@@ -2396,6 +2400,77 @@ MU and CEG moving on AI-spending news is the W24 amendment to Lesson 5 again, an
 
 *Next check-in: ~December 18, 2026 (Week 32). MU earnings December 17. Markets close December 25, so Week 33 will use the December 24 close. MA ex-dividend January 8.*
 
+
+### Week 32: December 18, 2026
+
+*Portfolio is 221 days old. All prices are Finnhub quotes stamped December 18, 2026, on all seven symbols, and match the stockanalysis.com closes to the cent.*
+
+#### Prices Used
+
+| Ticker | Entry Price | Current Price | Current Value | Price P&L | Dividend | Total P&L | Total Return % |
+|--------|-------------|---------------|---------------|-----------|----------|-----------|----------------|
+| MU | $792.53 | $806.37 | $101.74 | +$1.75 | +$0.04 | +$1.79 | +1.79% |
+| LLY | $944.90 | $1,315.00 | $139.17 | +$39.17 | +$0.55 | +$39.72 | +39.72% |
+| CEG | $315.02 | $273.67 | $86.87 | -$13.13 | +$0.41 | -$12.72 | -12.72% |
+| LMT | $503.78 | $601.16 | $119.32 | +$19.32 | +$2.08 | +$21.40 | +21.40% |
+| MA | $495.00 | $654.80 | $132.28 | +$32.28 | +$0.35 | +$32.63 | +32.63% |
+| **Total** | | | **$579.39** | **+$79.40** | **+$3.43** | **+$82.83** | **+16.57%** |
+
+*Price-only return +15.88%; total return **+16.57%**, up 2.39 points from W31's +14.18%. No new ex-dividend this week; Micron declared $0.15 with a December 28 record date (see the Dividend Ledger). Cumulative dividends $3.4291.*
+
+**Benchmarks:**
+- SPY: $739.30 to $727.39 = **-1.61%** (+3.13% on the week)
+- QQQ: $713.29 to $677.90 = **-4.96%** (+5.83% on the week)
+- Portfolio (total return) vs. SPY: **+18.18 pp ahead**
+- Portfolio (total return) vs. QQQ: **+21.53 pp ahead**
+
+*All three rose. The book gained 2.39 points from entry against SPY's 2.99 and QQQ's 5.24, so the SPY lead narrowed 0.60 points and the QQQ lead 2.84. The benchmarks moved more: a chip rally lifted QQQ, while LLY's slide held the book back.*
+
+#### The Week's One Fact
+
+**CEG gained $15.15, more than the book's whole $11.94 weekly gain, and rose on all five days with no company news.** LLY lost the most, $6.33, falling on all five days. December 17 was the best day for the book, +$13.26, when MU and CEG together added $12.41. Daily closes per stockanalysis.com, valued at the book's share counts.
+
+#### What Moved and Why
+
+**MU (+6.56% WoW, +1.75% price).** Largest move: +7.87% on December 16, with SanDisk up 11.87% and SMH 5.54%, on a Bloomberg report that Anthropic is seeking a $17B loan to buy Nvidia chips (Yahoo Finance). It rose 7.24% on December 17 with SMH up 8.33%. After that close Micron reported record revenue of $63.61B and guided to $68.0B (company release), then fell 6.22% on December 18 while SMH rose 0.50%, on rising startup costs at new fabs: company news (investingLive).
+
+**LLY (-4.35% WoW, +39.17% price).** Largest move: -1.21% on December 16, when XLV rose 0.26% and Novo Nordisk fell 0.70%. It fell on all five days; Novo fell 5.36% on the week and XLV 0.79%. MarketBeat's daily notes name no cause, and no company news was found. One automated report cites profit-taking and a pending EU decision on the orforglipron pill, which the EMA's timetable puts around December 21. Unexplained beyond GLP-1 peers drifting lower.
+
+**CEG (+21.13% WoW, -13.13% price).** Largest move: +6.36% on December 17, with GE Vernova up 4.97%, Vistra 4.01% and Talen 3.80% as the S&P 500 rose about 3.2% on easing chip-export worries (Kalkine, Trefis). It rose 2.79% on December 15, a down day, after Morgan Stanley raised its target to $400 from $393 (GuruFocus), and 4.01% on December 16 with GE Vernova up 8.63%. Constellation filed nothing that week (Trefis). AI-power buying, not company facts.
+
+**LMT (-1.50% WoW, +19.33% price).** Largest move: -3.62% on December 15, with Northrop down 2.80%, RTX 2.67%, General Dynamics 2.48% and ITA 2.12% on the hot producer-price day (Kalkine, Investorideas). Sector, not company news. Morgan Stanley cut its target to $696 from $835 on December 16 (Motley Fool), when it fell 1.69%. It rose 3.18% on December 18 with ITA up 2.45% and Northrop 2.55%; no cause found.
+
+**MA (-0.99% WoW, +32.28% price).** Largest move: -2.55% on December 15, with Visa down 2.71%, American Express 3.51% and XLF 1.58%, as a hot core producer-price reading raised Fed hike odds (Kalkine). Same group, same day: sector, not Mastercard news. It recovered 2.33% over the last three days; Visa ended the week down 0.28%.
+
+#### Macro Context
+
+The week split in two. December 14 fell 1.11% (SPY) on AI-funding worries, with Nvidia at a new closing low for the year (Closing Look). On December 15 November core producer prices rose 0.4% against 0.2% expected (BLS, via Babypips); the S&P 500 fell 1.30% with all 11 sectors lower and the Dow gave up its 2026 gain (UPI). On December 16 November retail sales were flat, but the control group rose 0.7% against about 0.3% expected (Advisor Perspectives), and the Anthropic loan report lifted chips. December 17 decided the week: President Trump said he would let China buy lower-end AI chips, Nvidia rose 11.75%, and SPY gained 3.30% (Benzinga, Yahoo Finance). The 10-year yield rose about 15 basis points in two sessions to 4.99% on December 17 as tanker attacks lifted oil (CEO Economy); no Friday close was found for either. SPY rose 3.13% on the week. Wraps give the S&P 500's December 18 gain as 1.46% to 1.6%; SPY's close per stockanalysis.com was +1.15%.
+
+#### Lesson: None This Week
+
+CEG and MU moving on AI-spending news is the W24 amendment to Lesson 5 again, and MU falling on a record report repeats the W7 concept. Nothing new.
+
+#### Thesis Status Check
+
+| Position | Thesis Status | Notes |
+|----------|--------------|-------|
+| MU | ⚠️ Pressured | Record $63.61B revenue, a $68.0B guide and flat 87% margins answer the DRAM price-peak calls; no break criterion met. Flag kept until Fab 11E status is confirmed; no update found. |
+| LLY | ✅ Intact | Fell all week with Novo Nordisk; no company news found. EU decision on the orforglipron pill expected around December 21. 2027 guidance in January. |
+| CEG | ✅ Intact | Up 21% on AI-power buying after last week's 52-week low. No company news; no hyperscaler walked back a power deal. Price moved both ways, the business did not. |
+| LMT | ⚠️ Pressured | Fell with defense peers on PPI day; Morgan Stanley cut its target to $696. Defense is funded at fiscal 2026 levels through March 19; growth still unfunded. Flag stays. |
+| MA | ✅ Intact | Fell with Visa and American Express on December 15, then recovered. No interchange action or volume migration. $1.00 dividend ex-date January 8. |
+
+#### Things to Watch Next Week
+- **Short week.** Markets close December 25, so Week 33 uses the December 24 close (a shortened session).
+- **MU.** Analyst follow-up on startup costs and margins, and any Fab 11E update. Dividend $0.15, record date December 28.
+- **LLY.** The European Commission decision on orforglipron, expected around December 21.
+- **AI financing.** The Anthropic loan talks and China chip-sale rules. Hyperscaler capex cuts, not price moves, are the break test for MU and CEG.
+- **Dividend.** MA $1.00, ex-date January 8: about $0.20.
+
+---
+
+*Next check-in: ~December 24, 2026 (Week 33, Thursday close; markets closed December 25). MU dividend record date December 28, MA ex-dividend January 8, Fed meeting late January.*
+
 ---
 
 ## Quarterly Reviews
@@ -2716,7 +2791,7 @@ MU and CEG supplied most of the volatility and none of the gain. They are the tw
 | LLY (Q3) | October 29, 2026 | Q3 (W25): REPORTED October 29, 2026. Revenue $24.4B (+39%) vs about $22.6B consensus, non-GAAP EPS $7.48 vs $6.26 to $6.67 (sources differ), Mounjaro $10.7B (+65%). 2026 revenue guidance raised to $91B to $92B; non-GAAP EPS range $35.00 to $36.00 after a $4.57 acquired IPR&D charge. Stock +6.63% that session, +11.31% on the week. Next report ~early Feb 2027. |
 | MA (Q3) | October 29, 2026 | Q3 (W25): REPORTED October 29, 2026. Net revenue $9.8B (+14%), adjusted EPS $5.31 vs about $5.16 consensus, purchase volume +9%, cross-border +11%, value-added services +19%. Some deals moved from Q4 into Q3. Stock +4.16% that session, +2.31% on the week. Next report ~late Jan 2027. |
 | CEG (Q3) | November 9, 2026 | Q3 (W27): REPORTED November 9, 2026. Adjusted EPS $5.06 vs $3.72 to $3.90 consensus (sources differ), GAAP EPS $5.19, revenue $9.55B. 2026 adjusted EPS guidance narrowed to $12.50 to $12.80, midpoint raised for the second time this year. Agreed to buy the 609 MW Rhode Island State Energy Center for $715M. Stock +10.46% that session, +12.21% on the week. Next report ~late Feb 2027. |
-| MU (FY Q1 2027) | December 17, 2026 (confirmed) | W29: Micron announced the date on November 19, call at 2:30 p.m. MT (Quiver Quant, reporting the company release). Fiscal Q4 (reported in late September) has no row here; it was not logged at the time. |
+| MU (FY Q1 2027) | December 17, 2026 (confirmed) | W32: REPORTED December 17, 2026. Revenue $63.61B (record; $54.23B prior quarter), non-GAAP EPS $39.93 vs about $38.44 consensus, non-GAAP gross margin 87.0%. FQ2 guide: revenue $68.0B plus or minus $1.5B, gross margin about 87%, non-GAAP EPS $43.50 plus or minus $1.00. $36B added to the buyback; $0.15 dividend (company release). Stock -6.22% on December 18 on rising fab startup costs. Next report ~late March 2027. |
 | MA | July 30, 2026 (Q2) | ✅ **REPORTED — Q2 beat; stock +2.49% that session, +6.20% on the week; PTs raised across the street (BofA $735, TD Cowen $667, UBS $670, Morgan Stanley $681, KeyBanc $680, RBC $642, Raymond James $632; Baird trimmed to $660). Next report ~late Oct 2026** |
 | LLY | August 5, 2026 (Q2) | ✅ **REPORTED — blowout beat: adjusted EPS $8.38 vs $6.01 consensus, revenue $23.0B vs $20.73B (+48% YoY), Mounjaro $9.9B (+91%); FY26 sales guidance raised to $85–87B from $82–85B, adjusted EPS $35.50–36.50; $4.5B added to Indiana manufacturing. Stock +4.86% that session, +3.21% on the week. PTs raised: Morgan Stanley $1,419, Cantor $1,410, BMO $1,400, Truist $1,376, Wells Fargo $1,330. Cleared the guidance-raise bar Goldman set in W12. Next report ~late Oct 2026** |
 | CEG | August 5–6, 2026 (Q2) | ✅ **REPORTED — adjusted EPS $2.55 vs $2.34 consensus (9.5% beat); FY26 guidance raised to $11.50–$12.50; ~920MW new long-term nuclear PPAs; path to 20% earnings growth through 2029; gas-plant sale to LS Power; CEO adding Chairman role. Revenue $7.5B missed $7.94B est. Stock opened Aug 6 at $277.92, hit $283.43, reversed to close -1.52%; +2.72% on the week, behind QQQ's +5.09%. BMO PT to $379. The anticipated repricing did not occur — see the W13 concept. Next report ~late Oct 2026** |
