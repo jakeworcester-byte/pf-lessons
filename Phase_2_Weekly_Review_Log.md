@@ -2444,7 +2444,11 @@ MU and CEG moving on AI-spending news is the W24 amendment to Lesson 5 again, an
 
 #### Macro Context
 
-The week split in two. December 14 fell 1.11% (SPY) on AI-funding worries, with Nvidia at a new closing low for the year (Closing Look). On December 15 November core producer prices rose 0.4% against 0.2% expected (BLS, via Babypips); the S&P 500 fell 1.30% with all 11 sectors lower and the Dow gave up its 2026 gain (UPI). On December 16 November retail sales were flat, but the control group rose 0.7% against about 0.3% expected (Advisor Perspectives), and the Anthropic loan report lifted chips. December 17 decided the week: President Trump said he would let China buy lower-end AI chips, Nvidia rose 11.75%, and SPY gained 3.30% (Benzinga, Yahoo Finance). The 10-year yield rose about 15 basis points in two sessions to 4.99% on December 17 as tanker attacks lifted oil (CEO Economy); no Friday close was found for either. SPY rose 3.13% on the week. Wraps give the S&P 500's December 18 gain as 1.46% to 1.6%; SPY's close per stockanalysis.com was +1.15%.
+The week split in two. December 14: the S&P 500 fell 1.15% on AI-funding worries, with Nvidia at a new closing low for the year (Closing Look). December 15: November core producer prices rose 0.4% against 0.2% expected (BLS, via Babypips); the S&P 500 fell 1.30% to 6,893.46 with all 11 sectors lower, and the Dow gave up its 2026 gain (UPI). December 16: November retail sales were flat, but the control group rose 0.7% against about 0.3% expected (Advisor Perspectives), and the Anthropic loan report lifted chips; the S&P 500 rose 1.17%. December 17 decided the week: President Trump said he would let China buy lower-end AI chips, Nvidia rose 11.75%, and the S&P 500 rose 3.19% to 7,196.60 (Benzinga, Yahoo Finance). December 18: the S&P 500 rose 1.46% to 7,301.33, up 3.33% on the week. SPY rose only 1.15% that day because it went ex-dividend ($2.33653, stockanalysis.com); with the dividend, about 1.47%. The 10-year Treasury yield closed at 4.98%, up from 4.88% on December 11, with a 4.99% high close on December 17 (Treasury.gov daily par yield curve). Brent futures rose 6.2% on the week to $90.02 and WTI 5.2% to $81.25 (Yahoo Finance settlements), as tanker attacks lifted oil from December 16 (CEO Economy). Index and oil closes per Yahoo Finance; SPY closes per stockanalysis.com.
+
+#### Correction to Week 31
+
+Week 31 put the 10-year yield "near 4.9% (sources give 4.89% and 4.92%)" on December 11. Treasury.gov's daily par yield curve gives 4.88%.
 
 #### Lesson: None This Week
 
